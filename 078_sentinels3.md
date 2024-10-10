@@ -1,8 +1,9 @@
 
-#078_sentinels3
+078_sentinels3
+===============
 
 
-'''zig
+```zig
 //
 // We were able to get a printable string out of a many-item
 // pointer by using a slice to assert a specific length.
@@ -31,4 +32,4 @@ pub fn main() void {
     print("{s}\n", .{printable});
 }
 
-'''
+```

@@ -1,8 +1,9 @@
 
-#052_slices
+052_slices
+===============
 
 
-'''zig
+```zig
 // We've seen that passing arrays around can be awkward. Perhaps you
 // remember a particularly horrendous function definition from quiz3?
 // This function can only take arrays that are exactly 4 items long!
@@ -57,4 +58,4 @@ fn printHand(hand: []u8) void {
 // Fun fact: Under the hood, slices are stored as a pointer to
 // the first item and a length.
 
-'''
+```

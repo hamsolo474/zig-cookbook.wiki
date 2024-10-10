@@ -1,8 +1,9 @@
 
-#067_comptime2
+067_comptime2
+===============
 
 
-'''zig
+```zig
 //
 // We've seen that Zig implicitly performs some evaluations at
 // compile time. But sometimes you'll want to explicitly request
@@ -68,4 +69,4 @@ pub fn main() void {
     //@compileLog("Count at compile time: ", count);
 }
 
-'''
+```

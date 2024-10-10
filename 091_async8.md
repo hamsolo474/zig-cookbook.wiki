@@ -1,8 +1,9 @@
 
-#091_async8
+091_async8
+===============
 
 
-'''zig
+```zig
 //
 // You have doubtless noticed that 'suspend' requires a block
 // expression like so:
@@ -39,4 +40,4 @@ fn suspendable() void {
     print("X", .{});
 }
 
-'''
+```

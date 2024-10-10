@@ -1,8 +1,9 @@
 
-#074_comptime9
+074_comptime9
+===============
 
 
-'''zig
+```zig
 //
 // In addition to knowing when to use the 'comptime' keyword,
 // it's also good to know when you DON'T need it.
@@ -66,4 +67,4 @@ pub fn main() void {
 // expression it can figure out at compile time, it's sometimes
 // surprising how few places actually need the keyword.
 
-'''
+```

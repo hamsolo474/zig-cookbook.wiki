@@ -1,8 +1,9 @@
 
-#094_c_math
+094_c_math
+===============
 
 
-'''zig
+```zig
 //
 // Often, C functions are used where no equivalent Zig function exists
 // yet. Okay, that's getting less and less. ;-)
@@ -45,4 +46,4 @@ pub fn main() !void {
     std.debug.print("The normalized angle of {d: >3.1} degrees is {d: >3.1} degrees.\n", .{ angle, result });
 }
 
-'''
+```

@@ -1,8 +1,9 @@
 
-#043_pointers5
+043_pointers5
+===============
 
 
-'''zig
+```zig
 // As with integers, you can pass a pointer to a struct when you
 // will wish to modify that struct. Pointers are also useful when
 // you need to store a reference to a struct (a "link" to it).
@@ -99,4 +100,4 @@ fn printCharacter(c: *Character) void {
     }
 }
 
-'''
+```

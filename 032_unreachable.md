@@ -1,8 +1,9 @@
 
-#032_unreachable
+032_unreachable
+===============
 
 
-'''zig
+```zig
 //
 // Zig has an "unreachable" statement. Use it when you want to tell the
 // compiler that a branch of code should never be executed and that the
@@ -48,4 +49,4 @@ pub fn main() void {
     std.debug.print("\n", .{});
 }
 
-'''
+```

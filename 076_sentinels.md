@@ -1,8 +1,9 @@
 
-#076_sentinels
+076_sentinels
+===============
 
 
-'''zig
+```zig
 //
 // A sentinel value indicates the end of data. Let's imagine a
 // sequence of lowercase letters where uppercase 'S' is the
@@ -109,4 +110,4 @@ fn printSequence(my_seq: anytype) void {
     print(". ", .{});
 }
 
-'''
+```

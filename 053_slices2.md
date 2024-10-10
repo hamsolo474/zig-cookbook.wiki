@@ -1,8 +1,9 @@
 
-#053_slices2
+053_slices2
+===============
 
 
-'''zig
+```zig
 // You are perhaps tempted to try slices on strings? They're arrays of
 // u8 characters after all, right? Slices on strings work great.
 // There's just one catch: don't forget that Zig string literals are
@@ -34,4 +35,4 @@ fn printPhrase(part1: []const u8, part2: []const u8, part3: []const u8) void {
     std.debug.print("'{s} {s} {s}.' ", .{ part1, part2, part3 });
 }
 
-'''
+```

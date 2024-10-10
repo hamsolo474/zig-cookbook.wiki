@@ -1,8 +1,9 @@
 
-#099_formatting
+099_formatting
+===============
 
 
-'''zig
+```zig
 //
 // Terminals have come a long way over the years. Starting with
 // monochrome lines on flickering CRT monitors and continuously
@@ -144,4 +145,4 @@ pub fn main() !void {
     }
 }
 
-'''
+```

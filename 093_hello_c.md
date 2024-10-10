@@ -1,8 +1,9 @@
 
-#093_hello_c
+093_hello_c
+===============
 
 
-'''zig
+```zig
 //
 // When Andrew Kelley announced the idea of a new programming language
 // - namely Zig - in his blog on February 8, 2016, he also immediately
@@ -72,4 +73,4 @@ pub fn main() void {
 // e.g. "zig run -lc hello_c.zig".
 //
 
-'''
+```

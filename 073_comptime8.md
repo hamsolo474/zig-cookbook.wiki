@@ -1,8 +1,9 @@
 
-#073_comptime8
+073_comptime8
+===============
 
 
-'''zig
+```zig
 //
 // As a matter of fact, you can put 'comptime' in front of any
 // expression to force it to be run at compile time.
@@ -69,4 +70,4 @@ fn assert(ok: bool) void {
 // Bonus fun fact: I accidentally replaced all instances of 'foo'
 // with 'llama' in this exercise and I have no regrets!
 
-'''
+```

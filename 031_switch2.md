@@ -1,8 +1,9 @@
 
-#031_switch2
+031_switch2
+===============
 
 
-'''zig
+```zig
 //
 // What's really nice is that you can use a switch statement as an
 // expression to return a value.
@@ -46,4 +47,4 @@ pub fn main() void {
     std.debug.print("\n", .{});
 }
 
-'''
+```

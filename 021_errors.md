@@ -1,8 +1,9 @@
 
-#021_errors
+021_errors
+===============
 
 
-'''zig
+```zig
 //
 // Believe it or not, sometimes things go wrong in programs.
 //
@@ -50,4 +51,4 @@ fn numberFail(n: u8) MyNumberError {
     return MyNumberError.TooFour;
 }
 
-'''
+```

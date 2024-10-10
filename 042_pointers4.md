@@ -1,8 +1,9 @@
 
-#042_pointers4
+042_pointers4
+===============
 
 
-'''zig
+```zig
 //
 // Now let's use pointers to do something we haven't been
 // able to do before: pass a value by reference to a function.
@@ -45,4 +46,4 @@ fn makeFive(x: *u8) void {
     x.* = 5; // fix me!
 }
 
-'''
+```

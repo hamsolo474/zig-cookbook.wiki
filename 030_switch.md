@@ -1,8 +1,9 @@
 
-#030_switch
+030_switch
+===============
 
 
-'''zig
+```zig
 //
 // The "switch" statement lets you match the possible values of an
 // expression and perform a different action for each.
@@ -57,4 +58,4 @@ pub fn main() void {
     std.debug.print("\n", .{});
 }
 
-'''
+```

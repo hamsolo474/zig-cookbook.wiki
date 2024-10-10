@@ -1,8 +1,9 @@
 
-#054_manypointers
+054_manypointers
+===============
 
 
-'''zig
+```zig
 // You can also make pointers to multiple items without using a slice.
 //     var foo: [4]u8 = [4]u8{ 1, 2, 3, 4 };
 //     var foo_slice: []u8 = foo[0..];
@@ -40,4 +41,4 @@ pub fn main() void {
     std.debug.print("{s}\n", .{zen12_string});
 }
 
-'''
+```

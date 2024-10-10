@@ -1,8 +1,9 @@
 
-#007_strings2
+007_strings2
+===============
 
 
-'''zig
+```zig
 //
 // Here's a fun one: Zig has multi-line strings!
 //
@@ -28,4 +29,4 @@ pub fn main() void {
     std.debug.print("{s}\n", .{lyrics});
 }
 
-'''
+```

@@ -1,8 +1,9 @@
 
-#047_methods
+047_methods
+===============
 
 
-'''zig
+```zig
 // Help! Evil alien creatures have hidden eggs all over the Earth
 // and they're starting to hatch!
 // Before you jump into battle, you'll need to know three things:
@@ -93,4 +94,4 @@ pub fn main() void {
     std.debug.print("Earth is saved!\n", .{});
 }
 
-'''
+```

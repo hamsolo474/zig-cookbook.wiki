@@ -1,8 +1,9 @@
 
-#027_defer
+027_defer
+===============
 
 
-'''zig
+```zig
 //
 // You can assign some code to run _after_ a block of code exits by
 // deferring it with a "defer" statement:
@@ -29,4 +30,4 @@ pub fn main() void {
     std.debug.print("One ", .{});
 }
 
-'''
+```

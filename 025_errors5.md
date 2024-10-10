@@ -1,8 +1,9 @@
 
-#025_errors5
+025_errors5
+===============
 
 
-'''zig
+```zig
 //
 // Zig has a handy "try" shortcut for this common error handling pattern:
 //
@@ -42,4 +43,4 @@ fn detect(n: u32) MyNumberError!u32 {
     return n;
 }
 
-'''
+```

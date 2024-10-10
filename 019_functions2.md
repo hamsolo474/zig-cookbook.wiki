@@ -1,8 +1,9 @@
 
-#019_functions2
+019_functions2
+===============
 
 
-'''zig
+```zig
 //
 // Now let's create a function that takes a parameter. Here's an
 // example that takes two parameters. As you can see, parameters
@@ -34,4 +35,4 @@ fn twoToThe(???) u32 {
     // returns "a to the power of b" as that same numeric type.
 }
 
-'''
+```

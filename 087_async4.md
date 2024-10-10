@@ -1,8 +1,9 @@
 
-#087_async4
+087_async4
+===============
 
 
-'''zig
+```zig
 //
 // It has probably not escaped your attention that we are no
 // longer capturing a return value from foo() because the 'async'
@@ -34,4 +35,4 @@ fn foo() void {
     }
 }
 
-'''
+```

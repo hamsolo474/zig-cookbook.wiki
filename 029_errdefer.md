@@ -1,8 +1,9 @@
 
-#029_errdefer
+029_errdefer
+===============
 
 
-'''zig
+```zig
 //
 // Another common problem is a block of code that could exit in multiple
 // places due to an error - but that needs to do something before it
@@ -63,4 +64,4 @@ fn increaseNumber(n: u32) MyErr!u32 {
     return n + 1;
 }
 
-'''
+```

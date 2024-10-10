@@ -1,8 +1,9 @@
 
-#008_quiz
+008_quiz
+===============
 
 
-'''zig
+```zig
 //
 // Quiz time! Let's see if you can fix this whole program.
 //
@@ -47,4 +48,4 @@ pub fn main() void {
     std.debug.print("Program in {s}!\n", .{lang});
 }
 
-'''
+```

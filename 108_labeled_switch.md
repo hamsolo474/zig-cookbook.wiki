@@ -1,8 +1,9 @@
 
-#108_labeled_switch
+108_labeled_switch
+===============
 
 
-'''zig
+```zig
 //
 // You've heard of while loops in exercises 011,012,013 and 014
 // You've also heard of switch expressions in exercises 030 and 31.
@@ -81,4 +82,4 @@ pub fn main() void {
     std.debug.print("The pull request has been merged.\n", .{});
 }
 
-'''
+```

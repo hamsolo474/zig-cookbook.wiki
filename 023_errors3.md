@@ -1,8 +1,9 @@
 
-#023_errors3
+023_errors3
+===============
 
 
-'''zig
+```zig
 //
 // One way to deal with error unions is to "catch" any error and
 // replace it with a default value.
@@ -32,4 +33,4 @@ fn addTwenty(n: u32) ??? {
     }
 }
 
-'''
+```

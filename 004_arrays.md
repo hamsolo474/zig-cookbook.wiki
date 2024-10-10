@@ -1,8 +1,9 @@
 
-#004_arrays
+004_arrays
+===============
 
 
-'''zig
+```zig
 //
 // Let's learn some array basics. Arrays are declared with:
 //
@@ -56,4 +57,4 @@ pub fn main() void {
     });
 }
 
-'''
+```

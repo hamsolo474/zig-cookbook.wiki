@@ -1,8 +1,9 @@
 
-#005_arrays2
+005_arrays2
+===============
 
 
-'''zig
+```zig
 //
 // Zig has some fun array operators.
 //
@@ -62,4 +63,4 @@ pub fn main() void {
     std.debug.print("\n", .{});
 }
 
-'''
+```

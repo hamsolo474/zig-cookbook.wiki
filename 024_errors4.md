@@ -1,8 +1,9 @@
 
-#024_errors4
+024_errors4
+===============
 
 
-'''zig
+```zig
 //
 // Using `catch` to replace an error with a default value is a bit
 // of a blunt instrument since it doesn't matter what the error is.
@@ -73,4 +74,4 @@ fn detectProblems(n: u32) MyNumberError!u32 {
     return n;
 }
 
-'''
+```

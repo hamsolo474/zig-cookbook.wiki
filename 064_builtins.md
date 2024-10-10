@@ -1,8 +1,9 @@
 
-#064_builtins
+064_builtins
+===============
 
 
-'''zig
+```zig
 //
 // The Zig compiler provides "builtin" functions. You've already
 // gotten used to seeing an @import() at the top of every
@@ -87,4 +88,4 @@ pub fn main() void {
     print("{b:0>8} backwards is {b:0>8}.\n", .{ input, tupni });
 }
 
-'''
+```

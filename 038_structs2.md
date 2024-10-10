@@ -1,8 +1,9 @@
 
-#038_structs2
+038_structs2
+===============
 
 
-'''zig
+```zig
 //
 // Grouping values in structs is not merely convenient. It also allows
 // us to treat the values as a single item when storing them, passing
@@ -62,4 +63,4 @@ pub fn main() void {
 // in binary (or 0xAA in hex) to all undefined locations to make them
 // easier to spot when debugging.
 
-'''
+```

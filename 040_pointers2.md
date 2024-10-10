@@ -1,8 +1,9 @@
 
-#040_pointers2
+040_pointers2
+===============
 
 
-'''zig
+```zig
 // It's important to note that variable pointers and constant pointers
 // are different types.
 //
@@ -29,4 +30,4 @@ pub fn main() void {
     std.debug.print("a: {}, b: {}\n", .{ a, b.* });
 }
 
-'''
+```

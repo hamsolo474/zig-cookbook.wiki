@@ -1,8 +1,9 @@
 
-#001_hello
+001_hello
+===============
 
 
-'''zig
+```zig
 //
 // Oh no, this is supposed to print "Hello world!" but it needs
 // your help.
@@ -25,4 +26,4 @@ fn main() void {
     std.debug.print("Hello world!\n", .{});
 }
 
-'''
+```

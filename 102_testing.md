@@ -1,8 +1,9 @@
 
-#102_testing
+102_testing
+===============
 
 
-'''zig
+```zig
 //
 // A big advantage of Zig is the integration of its own test system.
 // This allows the philosophy of Test Driven Development (TDD) to be
@@ -116,4 +117,4 @@ test "divide" {
     try testing.expectError(error.???, divide(15, 0));
 }
 
-'''
+```

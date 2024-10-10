@@ -1,8 +1,9 @@
 
-#012_while2
+012_while2
+===============
 
 
-'''zig
+```zig
 //
 // Zig 'while' statements can have an optional 'continue expression'
 // which runs every time the while loop continues (either at the
@@ -39,4 +40,4 @@ pub fn main() void {
     std.debug.print("n={}\n", .{n});
 }
 
-'''
+```

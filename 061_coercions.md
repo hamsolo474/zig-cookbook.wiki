@@ -1,8 +1,9 @@
 
-#061_coercions
+061_coercions
+===============
 
 
-'''zig
+```zig
 // It'll only take us a moment to learn the Zig type coercion
 // rules because they're quite logical.
 //
@@ -81,4 +82,4 @@ pub fn main() void {
     print("Letter: {u}\n", .{my_letter.?.*[0]});
 }
 
-'''
+```

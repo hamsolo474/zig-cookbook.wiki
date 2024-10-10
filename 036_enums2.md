@@ -1,8 +1,9 @@
 
-#036_enums2
+036_enums2
+===============
 
 
-'''zig
+```zig
 //
 // Enums are really just a set of numbers. You can leave the
 // numbering up to the compiler, or you can assign them
@@ -68,4 +69,4 @@ pub fn main() void {
     });
 }
 
-'''
+```

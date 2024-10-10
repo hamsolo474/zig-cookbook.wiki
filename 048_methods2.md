@@ -1,8 +1,9 @@
 
-#048_methods2
+048_methods2
+===============
 
 
-'''zig
+```zig
 // Zig's enums can also have methods! This comment originally asked
 // if anyone could find instances of enum methods in the wild. The
 // first five pull requests were accepted and here they are:
@@ -59,4 +60,4 @@ fn visitElephants(first_elephant: *Elephant) void {
         e = if (e.hasTail()) e.getTail() else break;
     }
 }
-'''
+```

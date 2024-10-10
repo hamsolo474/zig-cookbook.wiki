@@ -1,8 +1,9 @@
 
-#088_async5
+088_async5
+===============
 
 
-'''zig
+```zig
 //
 // Sure, we can solve our async value problem with a global
 // variable. But this hardly seems like an ideal solution.
@@ -52,4 +53,4 @@ fn getPageTitle(url: []const u8) []const u8 {
     return "Example Title.";
 }
 
-'''
+```

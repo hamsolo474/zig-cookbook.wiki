@@ -1,8 +1,9 @@
 
-#090_async7
+090_async7
+===============
 
 
-'''zig
+```zig
 //
 // Remember how a function with 'suspend' is async and calling an
 // async function without the 'async' keyword makes the CALLING
@@ -91,4 +92,4 @@ fn getBeef(input: u32) u32 {
 // instincts of the CPU. It is both terrifying and exhilarating.
 //
 
-'''
+```

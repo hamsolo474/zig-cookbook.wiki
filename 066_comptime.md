@@ -1,8 +1,9 @@
 
-#066_comptime
+066_comptime
+===============
 
 
-'''zig
+```zig
 //
 // "Compile time" is a program's environment while it is being
 // compiled. In contrast, "run time" is the environment while the
@@ -88,4 +89,4 @@ pub fn main() void {
     });
 }
 
-'''
+```

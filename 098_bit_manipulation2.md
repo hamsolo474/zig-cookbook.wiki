@@ -1,8 +1,9 @@
 
-#098_bit_manipulation2
+098_bit_manipulation2
+===============
 
 
-'''zig
+```zig
 //
 // Another useful application for bit manipulation is setting bits as flags.
 // This is especially useful when processing lists of something and storing
@@ -68,4 +69,4 @@ fn isPangram(str: []const u8) bool {
     return bits == 0x..???;
 }
 
-'''
+```

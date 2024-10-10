@@ -1,8 +1,9 @@
 
-#zig_notes.md
+zig_notes.md
+===============
 
 
-'''zig
+```zig
 
 POINTERS
 ========
@@ -129,4 +130,4 @@ Dont make this mistake again.
         try a = "b"; // Try can return an error
     }
 
-'''
+```

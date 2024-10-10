@@ -1,8 +1,9 @@
 
-#018_functions
+018_functions
+===============
 
 
-'''zig
+```zig
 //
 // Functions! We've already created lots of functions called 'main()'. Now let's
 // do something different:
@@ -34,4 +35,4 @@ pub fn main() void {
     return 42; // Number courtesy Douglas Adams
 }
 
-'''
+```

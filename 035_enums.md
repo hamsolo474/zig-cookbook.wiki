@@ -1,8 +1,9 @@
 
-#035_enums
+035_enums
+===============
 
 
-'''zig
+```zig
 //
 // Remember that little mathematical virtual machine we made using the
 // "unreachable" statement?  Well, there were two problems with the
@@ -59,4 +60,4 @@ pub fn main() void {
     std.debug.print("\n", .{});
 }
 
-'''
+```

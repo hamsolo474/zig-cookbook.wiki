@@ -1,8 +1,9 @@
 
-#045_optionals
+045_optionals
+===============
 
 
-'''zig
+```zig
 // Sometimes you know that a variable might hold a value or
 // it might not. Zig has a neat way of expressing this idea
 // called Optionals. An optional type just has a '?' like this:
@@ -46,4 +47,4 @@ fn deepThought() ?u8 {
 //    var number: u32 = maybe_bad catch 0;
 //
 
-'''
+```

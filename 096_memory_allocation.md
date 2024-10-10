@@ -1,8 +1,9 @@
 
-#096_memory_allocation
+096_memory_allocation
+===============
 
 
-'''zig
+```zig
 //
 // In most of the examples so far, the inputs are known at compile
 // time, thus the amount of memory used by the program is fixed.
@@ -82,4 +83,4 @@ pub fn main() !void {
 // For more details on memory allocation and the different types of
 // memory allocators, see https://www.youtube.com/watch?v=vHWiDx_l4V0
 
-'''
+```

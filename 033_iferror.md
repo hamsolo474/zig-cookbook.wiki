@@ -1,8 +1,9 @@
 
-#033_iferror
+033_iferror
+===============
 
 
-'''zig
+```zig
 //
 // Let's revisit the very first error exercise. This time, we're going to
 // look at an error-handling variation of the "if" statement.
@@ -59,4 +60,4 @@ fn numberMaybeFail(n: u8) MyNumberError!u8 {
     return n;
 }
 
-'''
+```

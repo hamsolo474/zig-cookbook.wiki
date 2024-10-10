@@ -1,8 +1,9 @@
 
-#086_async3
+086_async3
+===============
 
 
-'''zig
+```zig
 //
 // Because they can suspend and resume, async Zig functions are
 // an example of a more general programming concept called
@@ -33,4 +34,4 @@ fn foo(countdown: u32) void {
     }
 }
 
-'''
+```

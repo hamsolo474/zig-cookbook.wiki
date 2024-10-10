@@ -1,8 +1,9 @@
 
-#085_async2
+085_async2
+===============
 
 
-'''zig
+```zig
 //
 // So, 'suspend' returns control to the place from which it was
 // called (the "call site"). How do we give control back to the
@@ -32,4 +33,4 @@ fn foo() void {
     print("async!\n", .{});
 }
 
-'''
+```

@@ -1,8 +1,9 @@
 
-#097_bit_manipulation
+097_bit_manipulation
+===============
 
 
-'''zig
+```zig
 //
 // Bit manipulation is a very powerful tool, also from Zig.
 // Since the dawn of the computer age, numerous algorithms have been
@@ -99,4 +100,4 @@ pub fn main() !void {
 // For Crypto it is better not to use this, but in sorting algorithms like
 // Bubble Sort it works very well.
 
-'''
+```

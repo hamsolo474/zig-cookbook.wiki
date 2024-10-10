@@ -1,8 +1,9 @@
 
-#057_unions3
+057_unions3
+===============
 
 
-'''zig
+```zig
 // With tagged unions, it gets EVEN BETTER! If you don't have a
 // need for a separate enum, you can define an inferred enum with
 // your union all in one place. Just use the 'enum' keyword in
@@ -54,4 +55,4 @@ fn printInsect(insect: Insect) void {
 // programming languages. You might have also seen them called
 // "variants", "sum types", or even "enums"!
 
-'''
+```

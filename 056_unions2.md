@@ -1,8 +1,9 @@
 
-#056_unions2
+056_unions2
+===============
 
 
-'''zig
+```zig
 // It is really quite inconvenient having to manually keep track
 // of the active field in our union, isn't it?
 // Thankfully, Zig also has "tagged unions", which allow us to
@@ -58,4 +59,4 @@ fn printInsect(insect: Insect) void {
 // union types". Now we can add our own unions to the mix to handle
 // whatever situations we might encounter:
 //          union(Tag) { value: u32, toxic_ooze: void }
-'''
+```

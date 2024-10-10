@@ -1,8 +1,9 @@
 
-#070_comptime5
+070_comptime5
+===============
 
 
-'''zig
+```zig
 //
 // Being able to pass types to functions at compile time lets us
 // generate code that works with multiple types. But it doesn't
@@ -149,4 +150,4 @@ fn isADuck(possible_duck: anytype) bool {
     return is_duck;
 }
 
-'''
+```

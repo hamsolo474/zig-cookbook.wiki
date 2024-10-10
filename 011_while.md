@@ -1,8 +1,9 @@
 
-#011_while
+011_while
+===============
 
 
-'''zig
+```zig
 //
 // Zig 'while' statements create a loop that runs while the
 // condition is true. This runs once (at most):
@@ -38,4 +39,4 @@ pub fn main() void {
     std.debug.print("n={}\n", .{n});
 }
 
-'''
+```

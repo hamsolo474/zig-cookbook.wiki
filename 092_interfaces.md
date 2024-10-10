@@ -1,8 +1,9 @@
 
-#092_interfaces
+092_interfaces
+===============
 
 
-'''zig
+```zig
 //
 // Remember our ant and bee simulator constructed with unions
 // back in exercises 55 and 56? There, we demonstrated that
@@ -131,4 +132,4 @@ pub fn main() !void {
 //
 // Doctor Zoraptera loves it.
 
-'''
+```

@@ -1,8 +1,9 @@
 
-#delme
+delme
+===============
 
 
-'''zig
+```zig
 const std = @import("std");
 const fs = std.fs;
 const print = std.debug.print;
@@ -26,4 +27,4 @@ pub fn main() !void {
     }
 }
        
-'''
+```

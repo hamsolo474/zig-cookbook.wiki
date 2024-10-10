@@ -1,8 +1,9 @@
 
-#003_assignment
+003_assignment
+===============
 
 
-'''zig
+```zig
 //
 // It seems we got a little carried away making everything "const u8"!
 //
@@ -55,4 +56,4 @@ pub fn main() void {
     std.debug.print("{} {} {}\n", .{ n, pi, negative_eleven });
 }
 
-'''
+```

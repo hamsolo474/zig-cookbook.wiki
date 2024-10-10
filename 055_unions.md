@@ -1,8 +1,9 @@
 
-#055_unions
+055_unions
+===============
 
 
-'''zig
+```zig
 // A union lets you store different types and sizes of data at
 // the same memory address. How is this possible? The compiler
 // sets aside enough memory for the largest thing you might want
@@ -69,4 +70,4 @@ fn printInsect(insect: Insect, what_it_is: AntOrBee) void {
     }
 }
 
-'''
+```

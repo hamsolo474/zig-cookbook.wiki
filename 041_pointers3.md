@@ -1,8 +1,9 @@
 
-#041_pointers3
+041_pointers3
+===============
 
 
-'''zig
+```zig
 // The tricky part is that the pointer's mutability (var vs const) refers
 // to the ability to change what the pointer POINTS TO, not the ability
 // to change the VALUE at that location!
@@ -44,4 +45,4 @@ pub fn main() void {
     std.debug.print("foo={}, bar={}\n", .{ foo, bar });
 }
 
-'''
+```

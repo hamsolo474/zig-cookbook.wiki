@@ -1,8 +1,9 @@
 
-#065_builtins2
+065_builtins2
+===============
 
 
-'''zig
+```zig
 //
 // Zig has builtins for mathematical operations such as...
 //
@@ -153,4 +154,4 @@ fn maximumNarcissism(myType: anytype) []const u8 {
     return @typeName(myType)[14..];
 }
 
-'''
+```

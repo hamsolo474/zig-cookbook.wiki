@@ -1,8 +1,9 @@
 
-#037_structs
+037_structs
+===============
 
 
-'''zig
+```zig
 //
 // Being able to group values together lets us turn this:
 //
@@ -63,4 +64,4 @@ pub fn main() void {
     });
 }
 
-'''
+```

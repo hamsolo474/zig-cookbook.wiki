@@ -1,8 +1,9 @@
 
-#069_comptime4
+069_comptime4
+===============
 
 
-'''zig
+```zig
 //
 // One of the more common uses of 'comptime' function parameters is
 // passing a type to a function:
@@ -58,4 +59,4 @@ fn makeSequence(comptime T: type, ??? size: usize) [???]T {
     return sequence;
 }
 
-'''
+```

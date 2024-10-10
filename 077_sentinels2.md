@@ -1,8 +1,9 @@
 
-#077_sentinels2
+077_sentinels2
+===============
 
 
-'''zig
+```zig
 //
 // ------------------------------------------------------------
 //  TOP SECRET  TOP SECRET  TOP SECRET  TOP SECRET  TOP SECRET
@@ -70,4 +71,4 @@ pub fn main() void {
     print("{s}\n", .{printable});
 }
 
-'''
+```

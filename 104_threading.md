@@ -1,8 +1,9 @@
 
-#104_threading
+104_threading
+===============
 
 
-'''zig
+```zig
 //
 // Whenever there is a lot to calculate, the question arises as to how
 // tasks can be carried out simultaneously. We have already learned about
@@ -138,4 +139,4 @@ fn thread_function(num: usize) !void {
 //
 // But that's a topic for another exercise.
 
-'''
+```

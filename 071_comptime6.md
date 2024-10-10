@@ -1,8 +1,9 @@
 
-#071_comptime6
+071_comptime6
+===============
 
 
-'''zig
+```zig
 //
 // There have been several instances where it would have been
 // nice to use loops in our programs, but we couldn't because the
@@ -58,4 +59,4 @@ pub fn main() void {
     print(".\n", .{});
 }
 
-'''
+```

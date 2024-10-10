@@ -1,8 +1,9 @@
 
-#fizzbuzz
+fizzbuzz
+===============
 
 
-'''zig
+```zig
 const std = @import("std");
 const print = std.debug.print;
 pub fn main() void{
@@ -22,4 +23,4 @@ pub fn main() void{
 
 }
 
-'''
+```

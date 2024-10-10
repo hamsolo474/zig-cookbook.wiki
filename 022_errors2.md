@@ -1,8 +1,9 @@
 
-#022_errors2
+022_errors2
+===============
 
 
-'''zig
+```zig
 //
 // A common case for errors is a situation where we're expecting to
 // have a value OR something has gone wrong. Take this example:
@@ -33,4 +34,4 @@ pub fn main() void {
     std.debug.print("I compiled!\n", .{});
 }
 
-'''
+```

@@ -1,8 +1,9 @@
 
-#060_floats
+060_floats
+===============
 
 
-'''zig
+```zig
 // Zig has support for IEEE-754 floating-point numbers in these
 // specific sizes: f16, f32, f64, f80, and f128. Floating point
 // literals may be written in the same ways as integers but also
@@ -97,4 +98,4 @@ pub fn main() void {
 // C compatibility fact: There is also a Zig floating point type
 // specifically for working with C ABIs called c_longdouble.
 
-'''
+```

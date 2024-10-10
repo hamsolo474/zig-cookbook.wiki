@@ -1,8 +1,9 @@
 
-#062_loop_expressions
+062_loop_expressions
+===============
 
 
-'''zig
+```zig
 //
 // Remember using if/else statements as expressions like this?
 //
@@ -61,4 +62,4 @@ pub fn main() void {
     }
 }
 
-'''
+```

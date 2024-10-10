@@ -1,8 +1,9 @@
 
-#039_pointers
+039_pointers
+===============
 
 
-'''zig
+```zig
 ///
 // Check this out:
 //
@@ -36,4 +37,4 @@ pub fn main() void {
     std.debug.print("num1: {}, num2: {}\n", .{ num1, num2 });
 }
 
-'''
+```

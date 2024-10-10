@@ -1,8 +1,9 @@
 
-#068_comptime3
+068_comptime3
+===============
 
 
-'''zig
+```zig
 //
 // You can also put 'comptime' before a function parameter to
 // enforce that the argument passed to the function must be known
@@ -112,4 +113,4 @@ pub fn main() void {
 //
 // Answers can be found on the back of the Ziglings packaging.
 
-'''
+```

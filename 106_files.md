@@ -1,8 +1,9 @@
 
-#106_files
+106_files
+===============
 
 
-'''zig
+```zig
 //
 // Until now, we've only been printing our output in the console,
 // which is good enough for fighting aliens and hermit bookkeeping.
@@ -96,4 +97,4 @@ pub fn main() !void {
 //       - can you find a function for opening a file? how about deleting a file?
 //       - what kind of options can you use with those functions?
 
-'''
+```

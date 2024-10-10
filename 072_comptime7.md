@@ -1,8 +1,9 @@
 
-#072_comptime7
+072_comptime7
+===============
 
 
-'''zig
+```zig
 //
 // There is also an 'inline while'. Just like 'inline for', it
 // loops at compile time, allowing you to do all sorts of
@@ -70,4 +71,4 @@ pub fn main() void {
     print("{}\n", .{value});
 }
 
-'''
+```

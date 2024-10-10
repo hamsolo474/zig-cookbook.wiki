@@ -1,8 +1,9 @@
 
-#080_anonymous_structs
+080_anonymous_structs
+===============
 
 
-'''zig
+```zig
 //
 // Struct types are always "anonymous" until we give them a name:
 //
@@ -89,4 +90,4 @@ fn stripFname(mytype: []const u8) []const u8 {
 }
 // The above would be an instant red flag in a "real" program.
 
-'''
+```

@@ -1,8 +1,9 @@
 
-#089_async6
+089_async6
+===============
 
 
-'''zig
+```zig
 //
 // The power and purpose of async/await becomes more apparent
 // when we do multiple things concurrently. Foo and Bar do not
@@ -58,4 +59,4 @@ fn getPageTitle(url: []const u8) []const u8 {
     return "Example Title";
 }
 
-'''
+```

@@ -1,8 +1,9 @@
 
-#026_hello2
+026_hello2
+===============
 
 
-'''zig
+```zig
 //
 // Great news! Now we know enough to understand a "real" Hello World
 // program in Zig - one that uses the system Standard Out resource...which
@@ -31,4 +32,4 @@ pub fn main() !void {
     stdout.print("Hello world!\n", .{});
 }
 
-'''
+```

@@ -1,8 +1,9 @@
 
-#059_integers
+059_integers
+===============
 
 
-'''zig
+```zig
 // Zig lets you express integer literals in several convenient
 // formats. These are all the same value:
 //
@@ -31,4 +32,4 @@ pub fn main() void {
     print("{s} is cool.\n", .{zig});
 }
 
-'''
+```

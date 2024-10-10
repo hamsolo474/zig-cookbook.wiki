@@ -1,8 +1,9 @@
 
-#105_threading2
+105_threading2
+===============
 
 
-'''zig
+```zig
 //
 // Now that we are familiar with the principles of multi-threading,
 // let's boldly venture into a practical example from mathematics.
@@ -111,4 +112,4 @@ fn thread_pi(pi: *f64, begin: u64, end: u64) !void {
 // And you should remove the formatting restriction in "print",
 // otherwise you will not be able to see the additional digits.
 
-'''
+```

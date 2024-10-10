@@ -1,8 +1,9 @@
 
-#028_defer2
+028_defer2
+===============
 
 
-'''zig
+```zig
 //
 // Now that you know how "defer" works, let's do something more
 // interesting with it.
@@ -41,4 +42,4 @@ fn printAnimal(animal: u8) void {
     std.debug.print("Unknown", .{});
 }
 
-'''
+```

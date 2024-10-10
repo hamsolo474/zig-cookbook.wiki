@@ -1,8 +1,9 @@
 
-#006_strings
+006_strings
+===============
 
 
-'''zig
+```zig
 //
 // Now that we've learned about arrays, we can talk about strings.
 //
@@ -57,4 +58,4 @@ pub fn main() void {
     //
 }
 
-'''
+```
