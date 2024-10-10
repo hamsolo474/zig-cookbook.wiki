@@ -1,10 +1,3 @@
-
-zig_notes.md
-===============
-
-
-```zig
-
 POINTERS
 ========
 
@@ -129,5 +122,3 @@ Dont make this mistake again.
         var a = "a";
         try a = "b"; // Try can return an error
     }
-
-```
