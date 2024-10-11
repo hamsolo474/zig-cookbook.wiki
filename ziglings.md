@@ -4,6 +4,7 @@
 
 **Key notes:**
 
+Learning about the main function
 ```zig
 //
 // Oh no, this is supposed to print "Hello world!" but it needs
@@ -30,6 +31,8 @@ fn main() void {
 ```
 
 **Solution:**
+
+Just read the comments, the main function of a zig program is always public functions
 ```zig
  //
  const std = @import("std");
@@ -48,6 +51,7 @@ fn main() void {
 ===============
 
 **Key notes:**
+Learning about std and imports
 
 ```zig
 //
@@ -78,6 +82,10 @@ pub fn main() void {
 ```
 
 **Solution:**
+Standard convention is to use 
+    
+    const std = @import("std")
+
 ```zig
  // Please complete the import below:
  //
@@ -97,7 +105,7 @@ pub fn main() void {
 ===============
 
 **Key notes:**
-
+const vs var
 ```zig
 //
 // It seems we got a little carried away making everything "const u8"!
@@ -238,29 +246,21 @@ pub fn main() void {
 ```
 
 **Solution:**
+
+We need to change some_primes to a var
 ```zig
-     // (Problem 1)
-     // This "const" is going to cause a problem later - can you see what it is?
-     // How do we fix it?
 -    const some_primes = [_]u8{ 1, 3, 5, 7, 11, 13, 17, 19 };
 +    var some_primes = [_]u8{ 1, 3, 5, 7, 11, 13, 17, 19 };
- 
-     // Individual values can be set with '[]' notation.
-     // Example: This line changes the first prime to 2 (which is correct):
-@@ -40,11 +40,11 @@ pub fn main() void {
-     // (Problem 2)
-     // Looks like we need to complete this expression. Use the example
-     // above to set "fourth" to the fourth element of the some_primes array:
+```
+
+
+```zig
+pub fn main() void {
 -    const fourth = some_primes[???];
 +    const fourth = some_primes[3];
  
-     // (Problem 3)
-     // Use the len property to get the length of the array:
 -    const length = some_primes.???;
 +    const length = some_primes.len;
- 
-     std.debug.print("First: {}, Fourth: {}, Length: {}\n", .{
-         first, fourth, length,
 
 ```
 
@@ -335,13 +335,16 @@ pub fn main() void {
 ```
 
 **Solution:**
+As mentioned in the comments above to concatenate arrays we use ++
 ```zig
      // (Problem 1)
      // Please set this array concatenating the two arrays above.
      // It should result in: 1 3 3 7
 -    const leet = ???;
 +    const leet = le ++ et;
- 
+```
+And we use ** to multiply an array
+```zig
      // (Problem 2)
      // Please set this array using repetition.
      // It should result in: 1 0 0 1 1 0 0 1 1 0 0 1
@@ -420,28 +423,8 @@ pub fn main() void {
 
 **Solution:**
 ```zig
--//
- // Now that we've learned about arrays, we can talk about strings.
--//
- // We've already seen Zig string literals: "Hello world.\n"
--//
- // Zig stores strings as arrays of bytes.
--//
- //     const foo = "Hello";
--//
- // Is almost* the same as:
--//
- //     const foo = [_]u8{ 'H', 'e', 'l', 'l', 'o' };
--//
- // (* We'll see what Zig strings REALLY are in Exercise 77.)
--//
- // Notice how individual characters use single quotes ('H') and
- // strings use double quotes ("H"). These are not interchangeable!
--//
- const std = @import("std");
  
  pub fn main() void {
-@@ -24,18 +15,18 @@ pub fn main() void {
      // (Problem 1)
      // Use array square bracket syntax to get the letter 'd' from
      // the string "stardust" above.
@@ -459,16 +442,10 @@ pub fn main() void {
      const major = "Major";
      const tom = "Tom";
 -    const major_tom = major ??? tom;
-+    const major_tom = major ++ tom;
++    const major_tom = major ++ " " ++ tom;
  
      // That's all the problems. Let's see our results:
      std.debug.print("d={u} {s}{s}\n", .{ d, laugh, major_tom });
-@@ -49,5 +40,4 @@ pub fn main() void {
-     // While we're on this subject, 'c' (ASCII encoded character)
-     // would work in place for 'u' because the first 128 characters
-     // of UTF-8 are the same as ASCII!
--    //
- }
 
 ```
 
@@ -582,18 +559,9 @@ pub fn main() void {
 
 **Solution:**
 ```zig
-     // the idiomatic type to use for array indexing.
-     //
-     // There IS a problem on this line, but 'usize' isn't it.
 -    const x: usize = 1;
 +    var x: usize = 1;
  
-     // Note: When you want to declare memory (an array in this
-     // case) without putting anything in it, you can set it to
-@@ -33,10 +33,10 @@ pub fn main() void {
-     lang[0] = letters[x];
- 
-     x = 3;
 -    lang[???] = letters[x];
 +    lang[1] = letters[x];
  
@@ -601,9 +569,6 @@ pub fn main() void {
 -    lang[2] = letters[???];
 +    x = 5;
 +    lang[2] = letters[x];
- 
-     // We want to "Program in Zig!" of course:
-     std.debug.print("Program in {s}!\n", .{lang});
 
 ```
 
@@ -654,14 +619,8 @@ pub fn main() void {
 
 **Solution:**
 ```zig
-     const foo = 1;
- 
-     // Please fix this condition:
 -    if (foo) {
 +    if (foo == 1) {
-         // We want our program to print this message!
-         std.debug.print("Foo is 1!\n", .{});
-     } else {
 
 ```
 
